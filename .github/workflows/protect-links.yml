@@ -4,13 +4,20 @@ name: protect printed links
 # anyone scans a dead code. Added 2026-10-10.
 on:
   push:
+    branches: [main]
   pull_request:
+    branches: [main]
 permissions:
   contents: read
+
+concurrency:
+  group: protect-links-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - name: every protected page exists
