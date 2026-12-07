@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- The link Dear's share buttons send, on iPhone and Android. Phones go to
+     their own store; computers see both buttons. Shipped app versions point
+     here, so never delete it (go/PROTECTED.txt). The scan counter counts it. -->
+<title>Dear: Stay in Touch</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="One person a day, before you lose touch.">
+<meta property="og:title" content="Dear: Stay in Touch">
+<meta property="og:description" content="One person a day, before you lose touch.">
+<meta property="og:image" content="https://dearnudges.com/app-icon.png">
+<meta property="og:url" content="https://dearnudges.com/go/invite/">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="/img/icon-200.png">
+<script>
+  // iPadOS reports as Mac, so the touch check separates an iPad from a laptop.
+  (function () {
+    var ua = navigator.userAgent || '';
+    var ios = /iPad|iPhone|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    if (/Android/.test(ua)) {
+      location.replace('https://play.google.com/store/apps/details?id=com.elsewhere.dear&referrer=utm_source%3Dinvite%26utm_medium%3Dapp%26utm_campaign%3Dinvite');
+    } else if (ios) {
+      location.replace('https://apps.apple.com/app/id6760280035?ct=invite&mt=8');
+    }
+  })();
+</script>
+<style>
+  :root{ --cream:#F5F2EB; --ink:#171C29; --blue:#4A6DB5; --mute:#6E6A61; }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,sans-serif}
+  main{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px 26px}
+  img{width:72px;height:72px;border-radius:16px;margin-bottom:26px}
+  h1{font-size:clamp(30px,8vw,46px);font-weight:800;line-height:1.08;margin:0 0 14px;max-width:14ch}
+  p{font-size:18px;line-height:1.45;color:var(--mute);margin:0 0 34px;max-width:30ch}
+  .btn{display:block;width:100%;max-width:340px;padding:18px 22px;border-radius:14px;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;font-size:17px;margin:0 0 12px}
+  .more{color:var(--mute);margin-top:18px}
+</style>
+</head>
+<body>
+<main>
+  <img src="/img/icon-200.png" width="72" height="72" alt="Dear">
+  <h1>One person a day, before you lose touch.</h1>
+  <p>Text, call, done. No feed, no accounts, free to start.</p>
+  <a class="btn" href="https://apps.apple.com/app/id6760280035?ct=invite&amp;mt=8">Get it on iPhone</a>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.elsewhere.dear&amp;referrer=utm_source%3Dinvite%26utm_medium%3Dapp%26utm_campaign%3Dinvite">Get it on Android</a>
+  <a class="more" href="/">More about Dear</a>
+</main>
+</body>
+</html>

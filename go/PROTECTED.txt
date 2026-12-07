@@ -41,3 +41,4 @@ go/cafe.js
 go/tt/index.html
 go/pin/index.html
 go/ttf/index.html
+go/invite/index.html
