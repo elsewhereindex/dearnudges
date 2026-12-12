@@ -42,3 +42,13 @@ go/tt/index.html
 go/pin/index.html
 go/ttf/index.html
 go/invite/index.html
+
+# Links inside the Claude games (added 2026-12-12). Shared in messages and on share cards.
+go/jinx/index.html
+go/jinx-app/index.html
+go/mind/index.html
+go/mind-app/index.html
+go/know/index.html
+go/know-app/index.html
+go/jinx-card/index.html
+jinx/index.html
