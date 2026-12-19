@@ -45,6 +45,9 @@ Trilingual EN/FR/ES via a `data-lang` show/hide switcher. The app itself ships
 - **Facts must match the app.** The free tier is **15** people
   (`Constants.freeNudgeLimit`). Check any number against the source before
   publishing it; the free-tier figure has been wrong in public four separate times.
+- **Read `FACTS.md` before touching any number or citation.** It is the ledger of
+  every factual claim on the site: source, quote, who verified it and how. Add an
+  entry before adding a number. A blocked fetch means open the source in Chrome.
 - **Citations must survive being clicked.** If a statistic carries a DOI, the
   wording has to match what that paper actually reports.
 
