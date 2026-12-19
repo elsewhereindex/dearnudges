@@ -197,75 +197,106 @@ verified** · **under review** (Earl has not decided the wording).
   hearing from them, especially when reaching out 'just because.'" Also on
   about.html (card: "Liu et al., ..., 2022") and press.html ("Peggy Liu
   (2022)").
-- **Credit shown:** Liu, P.J., Rim, S., Min, L., & Min, K.E. (2022). *Journal
+- **Credit shown:** Liu, P.J., Rim, S., Min, L., & Min, K.E. (2023). *Journal
   of Personality and Social Psychology*. doi:10.1037/pspi0000402
 - **Source:** APA PsycNet record, https://doi.org/10.1037/pspi0000402,
   "The surprise of reaching out: Appreciated more than we think", JPSP
   124(4), 754 to 771. Abstract: "a robust underestimation of how much other
   people appreciate being reached out to".
 - **Verified:** dear-mini, opened in Chrome, 2026-12-19.
-- **Status:** verified, caveat. The finding matches. **Year:** APA lists the
-  article as **2023** (vol. 124, issue 4). The site says 2022 in three
-  places. If 2022 is the online-first date, that is defensible, but this
-  ledger hasn't seen that date. "Just because" is a paraphrase; the
-  abstract says "simply to check-in".
+- **Status:** verified, caveat. **Year is 2023** (APA: vol. 124, issue 4).
+  The site said 2022 in research, about and press until PR #6 changed all
+  three (Earl, 2026-12-19). "Just because" is a paraphrase; the abstract
+  says "simply to check-in".
 
 ### R8. Reconnecting feels less awkward than people expect
 
 - **As shown:** "People overestimate how awkward it will feel to reconnect
   with a lapsed friendship. The anticipatory anxiety is almost always worse
   than the actual conversation."
-- **Credit shown:** Boothby, E.J. & Bohns, V.K. (2021). *Journal of
-  Personality and Social Psychology*. See also: Harvard Business Review
-  summary, https://hbr.org/2022/02/you-should-actually-reach-out-to-that-old-friend
-- **What was found (dear-mini, 2026-12-19):**
-  - The HBR link is a **404** (opened in Chrome).
-  - Crossref has **no** Boothby & Bohns paper in JPSP. Their only joint
-    paper found is "Why a Simple Act of Kindness Is Not as Simple as It
-    Seems: Underestimating the Positive Impact of Our Compliments on
-    Others", *Personality and Social Psychology Bulletin* (2020/2021),
-    doi:10.1177/0146167220949003. It's about compliments, not reconnecting.
-- **Status:** **mis-cited / not verified.** The claim has no working source.
-  Earl decides: find the real source, or rewrite or drop the line.
+- **Credit shown:** Kumar, A. & Epley, N. (2021). *Journal of Experimental
+  Psychology: General*. doi:10.1037/xge0000962
+- **Source:** "It's surprisingly nice to hear you: Misunderstanding the
+  impact of communication media can lead to suboptimal choices of how to
+  connect with others", JEP: General 150(3), 595 to 607,
+  https://doi.org/10.1037/xge0000962 (APA PsycNet abstract). Field
+  experiment: participants reconnected with an old friend by phone or
+  email. Abstract: voice "created stronger social bonds and no increase in
+  awkwardness"; "miscalibrated expectations about awkwardness".
+- **Supporting review:** Aknin & Sandstrom (2024), "People are surprisingly
+  hesitant to reach out to old friends", *Communications Psychology*,
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC11332216/ It says "people
+  overestimate the awkwardness of reaching out to an old friend", citing
+  refs 26 to 28: Kumar & Epley 2021, Kumar & Epley 2022, and Liu et al.
+  2023 (R7).
+- **Verified:** dear-mini, both opened in Chrome, 2026-12-19.
+- **Status:** verified, caveat. **Unsupported words:** "almost always" (no
+  source states a frequency). Earl decides whether to soften it; a rewrite
+  means 31 translations.
+- **History:** credited Boothby & Bohns (2021), JPSP, with an HBR link,
+  until PR #6. No such Boothby & Bohns JPSP paper exists (their joint paper
+  is about compliments), and the HBR URL is a 404 with no Wayback copy.
 
 ### R9. Layers of ~5, ~15, ~50, ~150
 
 - **As shown:** "Humans organize relationships in concentric layers: ~5
   intimate, ~15 close friends, ~50 active network, ~150 stable contacts.
-  Each layer roughly triples in size." Also on about.html ("Robin Dunbar,
-  Personal Relationships, 2016") and press.html.
-- **Credit shown:** Dunbar, R.I.M. (2016). *Personal Relationships*.
-  doi:10.1111/pere.12149
-- **What was found (dear-mini, 2026-12-19, Chrome):** that DOI resolves to
-  an **"Issue Information"** front-matter page of *Personal Relationships*
-  vol. 24 issue 1 (2017), not a Dunbar paper. Crossref lists no Dunbar paper
-  in that journal in 2016.
-- **A source that does support it:** Zhou, Sornette, Hill & Dunbar (2005),
-  "Discrete hierarchical organization of social group sizes", *Proc. R. Soc.
-  B* 272, 439 to 447, doi:10.1098/rspb.2004.2970. Abstract (opened in
-  Chrome): "a preferred scaling ratio close to three"; group sizes
-  "approximating 3–5, 9–15, 30–45, etc." The abstract doesn't name 150 or
-  the layer labels.
-- **Status:** **mis-cited.** The claim matches the 2005 paper's abstract
-  (ratio about 3); the credit points at the wrong item. Earl decides the
-  replacement credit.
+  Each layer roughly triples in size." Also on about.html (card: "Robin
+  Dunbar, Royal Society Open Science, 2016") and press.html (no citation).
+- **Credit shown:** Dunbar, R.I.M. (2016). *Royal Society Open Science*.
+  doi:10.1098/rsos.150292
+- **Source:** Dunbar (2016), "Do online social media cut through the
+  constraints that limit the size of offline social networks?", *R. Soc.
+  Open Sci.* 3: 150292, https://doi.org/10.1098/rsos.150292 (open access).
+  Quotes: "a natural scaling ratio of approximately 3"; "these layers have
+  values that approximate 5, 15, 50 and 150".
+- **Also supports the ratio:** Zhou, Sornette, Hill & Dunbar (2005), *Proc.
+  R. Soc. B*, doi:10.1098/rspb.2004.2970 ("a preferred scaling ratio close
+  to three").
+- **Verified:** dear-mini, opened in Chrome, 2026-12-19.
+- **Status:** verified, caveat. The numbers and ratio match. The layer
+  labels ("intimate", "close friends", "active network", "stable contacts")
+  are the site's own wording; the paper names the inner layers "support
+  clique and sympathy group".
+- **History:** credited *Personal Relationships*, doi:10.1111/pere.12149
+  (an "Issue Information" page), until PR #6. Right author and year, wrong
+  journal and DOI.
+- **Caution for R10:** this same paper says people find phone and text
+  "less satisfying than face-to-face interactions".
 
 ### R10. Phone and video maintain the closest layers; text cannot
 
 - **As shown:** "Phone and video calls can maintain the two closest layers
   of friendship (5 and 15) with similar effectiveness to in-person contact.
   Text and social media alone cannot."
-- **Credit shown:** Dunbar, R.I.M. et al. (2021). *Royal Society Open
-  Science*. doi:10.1098/rsos.210298
-- **What was found (dear-mini, 2026-12-19, Chrome):** doi.org says **"DOI
-  NOT FOUND"** for 10.1098/rsos.210298. Crossref has no record either.
-- **Possible source, not opened:** Vlahovic, Roberts & Dunbar (2012),
-  *Journal of Computer-Mediated Communication*,
-  doi:10.1111/j.1083-6101.2012.01584.x. The publisher page showed a bot
-  check in Chrome. Whether it supports "similar effectiveness" for phone is
-  **unknown**.
-- **Status:** **not verified; the cited DOI does not exist.** Earl decides:
-  find the real source, or rewrite or drop the line.
+- **Credit shown (unchanged, broken):** Dunbar, R.I.M. et al. (2021).
+  *Royal Society Open Science*. doi:10.1098/rsos.210298. doi.org says "DOI
+  NOT FOUND"; Crossref has no Dunbar paper in RSOS on this topic from 2019
+  to 2023.
+- **What the real sources support** (dear-mini, opened in Chrome,
+  2026-12-19):
+  - Kumar & Epley (2021), doi:10.1037/xge0000962: voice (phone, video,
+    voice chat) "created stronger social bonds" than text. **Supports:**
+    voice beats text.
+  - Sherman, Michikyan & Greenfield (2013), *Cyberpsychology* 7(2),
+    doi:10.5817/CP2013-2-3, https://cyberpsychology.eu/article/view/4285:
+    bonding was greatest "in-person ... followed by video chat, audio chat,
+    and IM". **Supports:** order, text weakest. Note its published
+    correction: adjacent modes did not differ significantly.
+  - Vlahovic, Roberts & Dunbar (2012), *JCMC*,
+    doi:10.1111/j.1083-6101.2012.01584.x (PDF opened): longer interactions
+    predicted happiness "only for face-to-face interactions". **Does not
+    support** "similar effectiveness".
+  - Dunbar (2016) RSOS (R9): phone and text are "less satisfying than
+    face-to-face". **Contradicts** "similar effectiveness".
+- **Unsupported words:** "maintain the two closest layers of friendship (5
+  and 15)", "with similar effectiveness to in-person contact", and "social
+  media" in the last sentence. No source opened states these.
+- **Status:** **not verified.** Per the rule, the credit was left as is
+  because no opened source supports the sentence as written. It may come
+  from Dunbar's 2021 book *Friends*, which hasn't been opened. Earl decides:
+  credit Kumar & Epley 2021 and reword to what it supports, or find the
+  book passage.
 
 ### R11. Specific plans increase follow-through
 
