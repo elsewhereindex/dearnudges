@@ -21,8 +21,9 @@ It exists so nobody has to re-research a fact that has already been checked
    hand-edit `/<locale>/*.html`.
 
 Status values: **verified** (source opened, quote matches) · **verified,
-caveat** (matches with a limit noted) · **not yet verified** · **under
-review** (Earl has not decided the wording).
+caveat** (matches with a limit noted) · **mis-cited** (the claim may be
+right, but the credit points at the wrong or a missing item) · **not yet
+verified** · **under review** (Earl has not decided the wording).
 
 ---
 
@@ -143,17 +144,28 @@ review** (Earl has not decided the wording).
   Relationships."
 - **Credit shown:** Waldinger, R. & Schulz, M. (2023). *The Good Life*.
   adultdevelopmentstudy.org
-- **Status:** **under review.** Earl has not decided the wording. Don't change
-  the line until he does.
-- **What is known so far** (dear-mini, fetched, 2026-12-19): the Harvard
-  Gazette (11 Apr 2017,
-  https://news.harvard.edu/gazette/story/2017/04/over-nearly-80-years-harvard-study-has-been-showing-how-to-live-a-healthy-and-happy-life/)
-  gives "268 Harvard sophomores in 1938" (Grant) and "456 Boston inner-city
-  residents" (Glueck). 268 + 456 = 724, so 724 is both studies together, not
-  the Grant Study alone. The original cohorts were all men. "85 years" =
-  1938 to 2023 (arithmetic, not a quote). The book itself has not been
-  opened. adultdevelopmentstudy.org states no count, and its /about page is a
-  404.
+- **Sources:**
+  - APA, *Speaking of Psychology* ep. 228, Marc Schulz:
+    https://www.apa.org/news/podcasts/speaking-of-psychology/happy-life
+    "724 participants, almost two thirds were these inner-city boys";
+    "the 85-year-old Harvard Study".
+  - Harvard Gazette, 20 May 2025:
+    https://news.harvard.edu/gazette/story/2025/05/things-money-cant-buy-like-happiness-and-better-health
+    "It began in 1938 with 724 participants and has grown to 2,500";
+    "its 87-year run".
+  - Harvard Gazette, 11 Apr 2017:
+    https://news.harvard.edu/gazette/story/2017/04/over-nearly-80-years-harvard-study-has-been-showing-how-to-live-a-healthy-and-happy-life/
+    "268 Harvard sophomores in 1938" (Grant) and "456 Boston inner-city
+    residents" (Glueck). Wives were added later.
+- **Verified:** APA and Gazette 2025 opened in Chrome by elsewhere-mini,
+  2026-12-19. Gazette 2017 fetched by dear-mini, 2026-12-19.
+- **Status:** verified, caveat. Earl's decision, 2026-12-19: keep the line
+  exactly as is.
+- **Never drift:** 724 = 268 + 456, all men at the start. Strictly, the
+  "Grant Study" is the 268; the combined project is the Harvard Study of
+  Adult Development. Earl knowingly kept the name. "85 years" matches the
+  2023 book; the study was 87 years old in 2025. Don't update one number
+  without the other.
 
 ### R6. Hours to make a friend: 50, 90, 200+
 
@@ -173,36 +185,101 @@ review** (Earl has not decided the wording).
     abstract gives no hour figures.
 - **Kind of number:** the author's estimates, as reported by KU.
 - **Verified:** KU release fetched by dear-mini (HTTP 200), 2026-12-19. The
-  paper's full text was **not** opened: sagepub returned 403, and it is
-  likely paywalled.
-- **Status:** verified, caveat. The figures match the KU release; the paper
-  text is not yet verified. Next step: open the paper in Chrome, or add the
+  paper's full text was **not** opened: sagepub returned 403 to the fetch
+  and a bot check in Chrome (2026-12-19), which we don't get past.
+- **Status:** verified, caveat. **The verified source is the KU release**,
+  not the paper. The credit names only the paper. Option for Earl: add the
   KU release to the credit.
 
-### R7 to R11. Behavioural findings (not yet verified)
+### R7. People underestimate how much reaching out is appreciated
 
-Each of these is cited with a DOI or journal on research.html, and some repeat
-as cards on about.html and in press.html. None has been opened yet.
+- **As shown:** "People consistently underestimate how much others appreciate
+  hearing from them, especially when reaching out 'just because.'" Also on
+  about.html (card: "Liu et al., ..., 2022") and press.html ("Peggy Liu
+  (2022)").
+- **Credit shown:** Liu, P.J., Rim, S., Min, L., & Min, K.E. (2022). *Journal
+  of Personality and Social Psychology*. doi:10.1037/pspi0000402
+- **Source:** APA PsycNet record, https://doi.org/10.1037/pspi0000402,
+  "The surprise of reaching out: Appreciated more than we think", JPSP
+  124(4), 754 to 771. Abstract: "a robust underestimation of how much other
+  people appreciate being reached out to".
+- **Verified:** dear-mini, opened in Chrome, 2026-12-19.
+- **Status:** verified, caveat. The finding matches. **Year:** APA lists the
+  article as **2023** (vol. 124, issue 4). The site says 2022 in three
+  places. If 2022 is the online-first date, that is defensible, but this
+  ledger hasn't seen that date. "Just because" is a paraphrase; the
+  abstract says "simply to check-in".
 
-- **R7.** "People consistently underestimate how much others appreciate
-  hearing from them, especially when reaching out 'just because.'" Liu, Rim,
-  Min & Min (2022), *JPSP*, doi:10.1037/pspi0000402. Also on about.html and
-  press.html. **Not yet verified.**
-- **R8.** "People overestimate how awkward it will feel to reconnect with a
-  lapsed friendship..." Boothby & Bohns (2021), *JPSP*; HBR summary
-  https://hbr.org/2022/02/you-should-actually-reach-out-to-that-old-friend.
-  **Not yet verified.** The research page gives no DOI for this one.
-- **R9.** "~5 intimate, ~15 close friends, ~50 active network, ~150 stable
-  contacts. Each layer roughly triples in size." Dunbar (2016), *Personal
-  Relationships*, doi:10.1111/pere.12149. Also on about.html and press.html.
-  **Not yet verified.**
-- **R10.** "Phone and video calls can maintain the two closest layers (5 and
-  15) with similar effectiveness to in-person contact. Text and social media
-  alone cannot." Dunbar et al. (2021), *Royal Society Open Science*,
-  doi:10.1098/rsos.210298. **Not yet verified.**
-- **R11.** "Specific plans ... dramatically increase follow-through compared
-  to general intentions." Gollwitzer (1999), *American Psychologist* 54(7),
-  493 to 503. Also on about.html. **Not yet verified.**
+### R8. Reconnecting feels less awkward than people expect
+
+- **As shown:** "People overestimate how awkward it will feel to reconnect
+  with a lapsed friendship. The anticipatory anxiety is almost always worse
+  than the actual conversation."
+- **Credit shown:** Boothby, E.J. & Bohns, V.K. (2021). *Journal of
+  Personality and Social Psychology*. See also: Harvard Business Review
+  summary, https://hbr.org/2022/02/you-should-actually-reach-out-to-that-old-friend
+- **What was found (dear-mini, 2026-12-19):**
+  - The HBR link is a **404** (opened in Chrome).
+  - Crossref has **no** Boothby & Bohns paper in JPSP. Their only joint
+    paper found is "Why a Simple Act of Kindness Is Not as Simple as It
+    Seems: Underestimating the Positive Impact of Our Compliments on
+    Others", *Personality and Social Psychology Bulletin* (2020/2021),
+    doi:10.1177/0146167220949003. It's about compliments, not reconnecting.
+- **Status:** **mis-cited / not verified.** The claim has no working source.
+  Earl decides: find the real source, or rewrite or drop the line.
+
+### R9. Layers of ~5, ~15, ~50, ~150
+
+- **As shown:** "Humans organize relationships in concentric layers: ~5
+  intimate, ~15 close friends, ~50 active network, ~150 stable contacts.
+  Each layer roughly triples in size." Also on about.html ("Robin Dunbar,
+  Personal Relationships, 2016") and press.html.
+- **Credit shown:** Dunbar, R.I.M. (2016). *Personal Relationships*.
+  doi:10.1111/pere.12149
+- **What was found (dear-mini, 2026-12-19, Chrome):** that DOI resolves to
+  an **"Issue Information"** front-matter page of *Personal Relationships*
+  vol. 24 issue 1 (2017), not a Dunbar paper. Crossref lists no Dunbar paper
+  in that journal in 2016.
+- **A source that does support it:** Zhou, Sornette, Hill & Dunbar (2005),
+  "Discrete hierarchical organization of social group sizes", *Proc. R. Soc.
+  B* 272, 439 to 447, doi:10.1098/rspb.2004.2970. Abstract (opened in
+  Chrome): "a preferred scaling ratio close to three"; group sizes
+  "approximating 3–5, 9–15, 30–45, etc." The abstract doesn't name 150 or
+  the layer labels.
+- **Status:** **mis-cited.** The claim matches the 2005 paper's abstract
+  (ratio about 3); the credit points at the wrong item. Earl decides the
+  replacement credit.
+
+### R10. Phone and video maintain the closest layers; text cannot
+
+- **As shown:** "Phone and video calls can maintain the two closest layers
+  of friendship (5 and 15) with similar effectiveness to in-person contact.
+  Text and social media alone cannot."
+- **Credit shown:** Dunbar, R.I.M. et al. (2021). *Royal Society Open
+  Science*. doi:10.1098/rsos.210298
+- **What was found (dear-mini, 2026-12-19, Chrome):** doi.org says **"DOI
+  NOT FOUND"** for 10.1098/rsos.210298. Crossref has no record either.
+- **Possible source, not opened:** Vlahovic, Roberts & Dunbar (2012),
+  *Journal of Computer-Mediated Communication*,
+  doi:10.1111/j.1083-6101.2012.01584.x. The publisher page showed a bot
+  check in Chrome. Whether it supports "similar effectiveness" for phone is
+  **unknown**.
+- **Status:** **not verified; the cited DOI does not exist.** Earl decides:
+  find the real source, or rewrite or drop the line.
+
+### R11. Specific plans increase follow-through
+
+- **As shown:** "Specific plans ('I will do X at time Y in place Z')
+  dramatically increase follow-through compared to general intentions ('I
+  should do X')." Also on about.html.
+- **Credit shown:** Gollwitzer, P.M. (1999). *American Psychologist*,
+  54(7), 493-503.
+- **Source:** APA PsycNet, https://doi.org/10.1037/0003-066X.54.7.493,
+  "Implementation intentions: Strong effects of simple plans". Abstract:
+  "implementation intentions further the attainment of goals".
+- **Verified:** dear-mini, opened in Chrome, 2026-12-19.
+- **Status:** verified, caveat. The credit is exact. "Dramatically" is a
+  paraphrase of the title's "strong effects".
 
 ---
 
@@ -221,7 +298,11 @@ Never type these into a page.
   TelemetryDeck query in that docstring, because the API token is a paid
   feature Dear doesn't have.
 - **Value date:** `stats.json` "updated": 2026-12-06.
-- **Status:** not yet verified against TelemetryDeck in this ledger. The page
+- **Checked:** dear-mini ran the query above in the TelemetryDeck
+  Playground (Dear iOS app, org-wide), 2026-12-19: **4,438**. The site shows
+  4,358 (Dec 6). It is a running count, so a lower, older figure is
+  expected, not wrong.
+- **Status:** verified, caveat (stale by 80; refresh by hand). The page
   doesn't define "Hellos"; that wording is an open copy question for Earl.
 
 ### H2. Languages: 32
@@ -238,7 +319,11 @@ Never type these into a page.
 
 - **What it counts:** App Store Connect territories where the app is
   available (per `tools/build_stats.py`).
-- **Status:** not yet verified in this ledger. Value date 2026-12-06.
+- **Verified:** dear-mini read App Store Connect (API,
+  appAvailabilityV2 territoryAvailabilities), 2026-12-19: **175 territories,
+  175 available**.
+- **Status:** verified (App Store). Google Play availability not counted
+  here.
 
 ### H4. Accounts: 0
 
@@ -254,13 +339,26 @@ source and the store listing master
 (`~/dev/app-docs/dear/07-StoreListings/store-listings-master.md`), not
 against this file.
 
-- **P1. Free for up to 15 people.** about, press, support. App:
-  `Constants.freeNudgeLimit` (iOS). This figure has been wrong in public four
-  times. **Not yet verified in this ledger.**
-- **P2. "About $2.99/month in the US"**, plus the support FAQ's monthly and
-  yearly prices. US reference prices; stores set per-country prices. **Not
-  yet verified in this ledger.**
+- **P1. Free for up to 15 people.** about, press, support. iOS
+  `Constants.freeNudgeLimit = 15` (Friendo/Utilities/Constants.swift);
+  Android `NudgeEngine.FREE_NUDGE_LIMIT = 15`. Both on main, read by
+  dear-mini 2026-12-19. **Verified.** This figure has been wrong in public
+  four times; re-check on any change.
+- **P2. "About $2.99/month in the US"**, plus the support FAQ's $2.99 a
+  month and $29.99 a year. App Store Connect US prices, read via API by
+  dear-mini 2026-12-19: monthly **2.99** (since 2026-04-09), annual
+  **29.99** (since 2026-08-20). **Verified for the App Store US.** Google
+  Play prices not checked.
 - **P3. "Set with World Bank income data and Numbeo coffee prices."** about,
-  press. **Not yet verified in this ledger.**
-- **P4. Platform: iOS 18+, Android 8+.** about, press. **Not yet verified in
-  this ledger.**
+  press. `~/dev/app-docs/dear/05-Strategy/we-at-2026/SOURCES.csv` row 18:
+  "World Bank price level, Numbeo cappuccino cross-check, IMF PPP fallback"
+  (method in the pricing workbook, 2026-06).
+  `05-Strategy/submissions/supporting-pricing-parity.md` names World Bank
+  income data and a coffee-price target. **Verified, caveat:** per the
+  record, Numbeo is a cross-check, not the primary input, and the record
+  says "price level" where the site says "income data". The pricing
+  workbook itself was not opened.
+- **P4. Platform: iOS 18+, Android 8+.** about, press. iOS
+  `IPHONEOS_DEPLOYMENT_TARGET = 18.0` (all 10 build configurations);
+  Android `minSdk = 26` (Android 8.0). Read on main by dear-mini
+  2026-12-19. **Verified.**
