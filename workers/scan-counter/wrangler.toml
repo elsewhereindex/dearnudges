@@ -4,6 +4,10 @@ compatibility_date = "2026-10-01"
 workers_dev = false
 routes = [
   { pattern = "dearnudges.com/go/*", zone_name = "dearnudges.com" },
+  # Ad and partner landing pages (2026-12-21). worker.js LANDING is the real list.
+  { pattern = "dearnudges.com/color*", zone_name = "dearnudges.com" },
+  { pattern = "dearnudges.com/far*", zone_name = "dearnudges.com" },
+  { pattern = "dearnudges.com/family*", zone_name = "dearnudges.com" },
   { pattern = "onewhim.app/go/*", zone_name = "onewhim.app" }
 ]
 

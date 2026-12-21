@@ -6,8 +6,9 @@
     <!-- Landing page for Color Fields Press: the QR code in its coloring
          books and the "send it to a friend" screen on colorfieldspress.com.
          Both arrive through redirects Color Fields controls, carrying
-         utm_source=colorfields and utm_campaign=book or site. The campaign
-         is passed on to the stores so installs can be counted per source.
+         utm_source=colorfields and utm_campaign=book or site. Visits and
+         store taps are counted per source by the scan-counter worker, and
+         the campaign is passed on to the stores.
          Large text and big buttons on purpose: many book readers are not
          app people. Campaign page, so kept out of search. -->
     <meta name="robots" content="noindex">
@@ -119,8 +120,8 @@
         <p class="lede">Dear is a simple app for your phone. Each day it shows you one or two people you care about, with a button to text or call them.</p>
 
         <div class="get">
-            <a class="btn js-ios" href="https://apps.apple.com/app/id6760280035?ct=colorfields&amp;mt=8">Get Dear for iPhone</a>
-            <a class="btn js-android" href="https://play.google.com/store/apps/details?id=com.elsewhere.dear&amp;referrer=utm_source%3Dcolorfields%26utm_medium%3Dqr">Get Dear for Android</a>
+            <a class="btn js-ios" href="/go/out/?s=ios&amp;p=/color">Get Dear for iPhone</a>
+            <a class="btn js-android" href="/go/out/?s=android&amp;p=/color">Get Dear for Android</a>
         </div>
         <p class="free-note">Free for up to 15 people.</p>
 
@@ -152,8 +153,8 @@
         <p class="closing">A short hello is enough. Dear just helps you remember to send it.</p>
 
         <div class="get">
-            <a class="btn js-ios" href="https://apps.apple.com/app/id6760280035?ct=colorfields&amp;mt=8">Get Dear for iPhone</a>
-            <a class="btn js-android" href="https://play.google.com/store/apps/details?id=com.elsewhere.dear&amp;referrer=utm_source%3Dcolorfields%26utm_medium%3Dqr">Get Dear for Android</a>
+            <a class="btn js-ios" href="/go/out/?s=ios&amp;p=/color">Get Dear for iPhone</a>
+            <a class="btn js-android" href="/go/out/?s=android&amp;p=/color">Get Dear for Android</a>
         </div>
 
         <div class="footer-links">
@@ -165,24 +166,30 @@
     </main>
     <script>
     (function () {
-        // Which arrival: ?utm_campaign=book (QR code in a book) or =site
-        // (colorfieldspress.com after sending a picture). Only known values
-        // are used, so nothing a visitor types reaches the store links.
+        // Store buttons go through /go/out/, which counts the tap (no cookie,
+        // nothing about the person) and sends the visitor to the right store
+        // with the source and campaign attached. Only letters, digits and
+        // hyphens are passed on.
+        var PAGE = '/color';
         var q = new URLSearchParams(location.search);
-        var campaign = ({ book: 'book', site: 'site' })[q.get('utm_campaign')] || '';
-
+        var clean = function (v) { return (v || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 32); };
+        var src = clean(q.get('utm_source'));
+        var campaign = clean(q.get('utm_campaign'));
+        var medium = clean(q.get('utm_medium'));
+        // Color Fields arrivals: ?utm_campaign=book (QR code in a book) or
+        // =site (colorfieldspress.com after sending a picture).
+        if (!medium) medium = campaign === 'site' ? 'web' : 'qr';
         if (campaign === 'site') {
             document.getElementById('headline').textContent =
                 'You just sent a picture to someone. Dear helps you keep in touch.';
         }
-
-        var ct = 'colorfields' + (campaign ? '-' + campaign : '');
-        var medium = campaign === 'site' ? 'web' : 'qr';
-        var referrer = 'utm_source=colorfields&utm_medium=' + medium +
-                       (campaign ? '&utm_campaign=' + campaign : '');
-        var ios = 'https://apps.apple.com/app/id6760280035?ct=' + ct + '&mt=8';
-        var android = 'https://play.google.com/store/apps/details?id=com.elsewhere.dear&referrer=' +
-                      encodeURIComponent(referrer);
+        function out(store) {
+            var p = new URLSearchParams({ s: store, p: PAGE });
+            if (src) p.set('src', src);
+            if (campaign) p.set('c', campaign);
+            if (medium) p.set('m', medium);
+            return '/go/out/?' + p.toString();
+        }
 
         // iPadOS reports itself as a Mac, so touch support tells it apart.
         var ua = navigator.userAgent || '';
@@ -191,12 +198,12 @@
         var isAndroid = /Android/.test(ua);
 
         document.querySelectorAll('.js-ios').forEach(function (a) {
-            a.href = ios;
+            a.href = out('ios');
             if (isAndroid) a.classList.add('hide');
             if (isIOS) a.textContent = 'Get Dear, free';
         });
         document.querySelectorAll('.js-android').forEach(function (a) {
-            a.href = android;
+            a.href = out('android');
             if (isIOS) a.classList.add('hide');
             if (isAndroid) a.textContent = 'Get Dear, free';
         });
