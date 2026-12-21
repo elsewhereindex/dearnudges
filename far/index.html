@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Search test, audience A: adults whose friends live far away (utm_campaign=t1-far).
+         Visits and store taps are counted per source by the scan-counter
+         worker. Campaign page, so kept out of search. -->
+    <meta name="robots" content="noindex">
+    <title>Dear: for friends far away</title>
+    <meta name="description" content="Dear is a simple iPhone and Android app for keeping in touch with friends who live far away. One or two people a day, with a button to text or call.">
+    <meta name="apple-itunes-app" content="app-id=6760280035">
+    <meta property="og:title" content="Dear: keep in touch">
+    <meta property="og:description" content="One or two people a day, with a button to text or call.">
+    <meta property="og:image" content="https://dearnudges.com/app-icon.png">
+    <meta property="og:url" content="https://dearnudges.com/far/">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/png" href="/img/icon-200.png">
+    <link rel="apple-touch-icon" href="/img/icon-180.png">
+    <link rel="stylesheet" href="/fonts.css">
+    <link rel="stylesheet" href="/site.css">
+    <style>
+        :root {
+            --bg: #FAFAFD;
+            --ink: #2D2D2D;
+            --muted: #4A474D;
+            --soft: #5E5A60;
+            --accent: #4A6DB5;
+            --button: #6B8AD6;
+            --card: #FFFFFF;
+            --line: #E6E6EE;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #16161A;
+                --ink: #F2F2F5;
+                --muted: #D2D0D5;
+                --soft: #B4B1B7;
+                --accent: #8FA7E6;
+                --button: #6B8AD6;
+                --card: #212127;
+                --line: #2E2E36;
+            }
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Quicksand', -apple-system, sans-serif;
+            font-size: 20px;
+            background: var(--bg);
+            color: var(--ink);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            padding: 0 20px;
+            -webkit-font-smoothing: antialiased;
+        }
+        .page { max-width: 480px; width: 100%; text-align: center; padding: 36px 0 56px; }
+        .brand { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 26px; }
+        .brand img { width: 52px; height: 52px; border-radius: 12px; }
+        .wordmark {
+            font-family: 'Encode Sans Expanded', -apple-system, sans-serif;
+            font-weight: 900; font-size: 1.2rem; letter-spacing: 0.1em;
+            text-transform: uppercase; color: var(--accent);
+        }
+        h1 {
+            font-family: 'Inter', -apple-system, sans-serif;
+            font-weight: 700; font-size: 2rem; line-height: 1.2;
+            letter-spacing: -0.01em; margin-bottom: 16px; text-wrap: balance;
+        }
+        .lede { font-size: 1.1rem; line-height: 1.55; color: var(--muted); margin-bottom: 28px; }
+        /* One big button per store. Both show by default so the page works
+           with scripts off and on a computer; on a phone the script hides
+           the store that phone cannot use. */
+        .get { display: flex; flex-direction: column; gap: 14px; margin-bottom: 14px; }
+        .btn {
+            display: block; padding: 20px 24px; border-radius: 16px;
+            background: var(--button); color: #fff; text-decoration: none;
+            font-family: 'Inter', -apple-system, sans-serif;
+            font-weight: 700; font-size: 1.2rem; line-height: 1.25;
+        }
+        .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+        .hide { display: none; }
+        .free-note { font-size: 1rem; color: var(--soft); }
+        .shots { margin: 30px 0 8px; }
+        .points {
+            list-style: none; text-align: left; margin: 30px 0 8px;
+            background: var(--card); border: 1px solid var(--line);
+            border-radius: 18px; padding: 6px 22px;
+        }
+        .points li { padding: 16px 0; border-bottom: 1px solid var(--line); line-height: 1.5; font-size: 1.05rem; color: var(--muted); }
+        .points li:last-child { border-bottom: 0; }
+        .points strong { display: block; color: var(--ink); font-weight: 700; font-size: 1.15rem; margin-bottom: 4px; }
+        .closing { font-size: 1.1rem; color: var(--muted); line-height: 1.55; margin: 28px 0 20px; }
+        .footer-links { margin-top: 36px; display: flex; justify-content: center; gap: 22px; flex-wrap: wrap; }
+        .footer-links a { font-size: 0.9rem; color: var(--soft); text-decoration: none; font-weight: 600; }
+        .copyright { font-size: 0.8rem; color: var(--soft); margin-top: 14px; }
+        @media (max-width: 480px) {
+            .page { padding-top: 26px; }
+            h1 { font-size: 1.75rem; }
+        }
+    </style>
+</head>
+<body>
+    <main class="page">
+        <div class="brand">
+            <picture>
+                <source srcset="/img/icon-200.webp" type="image/webp">
+                <img src="/img/icon-200.png" width="52" height="52" alt="">
+            </picture>
+            <span class="wordmark">Dear</span>
+        </div>
+
+        <h1 id="headline">Who would you call if they lived next door?</h1>
+
+        <p class="lede">Dear is a simple app for your phone. Each day it shows you one or two people you care about, with a button to text or call them.</p>
+
+        <div class="get">
+            <a class="btn js-ios" href="/go/out/?s=ios&amp;p=/far">Get Dear for iPhone</a>
+            <a class="btn js-android" href="/go/out/?s=android&amp;p=/far">Get Dear for Android</a>
+        </div>
+        <p class="free-note">Free for up to 15 people.</p>
+
+        <div class="shots" role="group" aria-label="Screenshots">
+            <picture class="shot shot-side">
+                <source srcset="/img/shot-02.webp" type="image/webp">
+                <img src="/img/shot-02.png" width="555" height="1171" loading="lazy" decoding="async"
+                     alt="Your people in Dear, each with how often you'd like to be in touch">
+            </picture>
+            <picture class="shot shot-hero">
+                <source srcset="/img/shot-01.webp" type="image/webp">
+                <img src="/img/shot-01.png" width="555" height="1171" decoding="async"
+                     alt="Dear's daily card, with buttons to text, call or video call one person">
+            </picture>
+            <picture class="shot shot-side">
+                <source srcset="/img/shot-03.webp" type="image/webp">
+                <img src="/img/shot-03.png" width="555" height="1171" loading="lazy" decoding="async"
+                     alt="The Dear widget on a phone's home screen">
+            </picture>
+        </div>
+
+        <ul class="points">
+            <li><strong>One or two names a day</strong>Pick the people you want to keep up with. Dear brings up one or two of them each day.</li>
+            <li><strong>Text or call in one tap</strong>Dear opens your messages or your phone. You say the rest.</li>
+            <li><strong>Your list stays on your phone</strong>No account to make and no ads.</li>
+        </ul>
+
+        <p class="closing">Far away doesn't have to mean out of touch. Dear helps you remember to say hello.</p>
+
+        <div class="get">
+            <a class="btn js-ios" href="/go/out/?s=ios&amp;p=/far">Get Dear for iPhone</a>
+            <a class="btn js-android" href="/go/out/?s=android&amp;p=/far">Get Dear for Android</a>
+        </div>
+
+        <div class="footer-links">
+            <a href="/">dearnudges.com</a>
+            <a href="/support.html">Help</a>
+            <a href="/privacy.html">Privacy</a>
+        </div>
+        <p class="copyright">&copy; 2026 Elsewhere Index LLC</p>
+    </main>
+    <script>
+    (function () {
+        // Store buttons go through /go/out/, which counts the tap (no cookie,
+        // nothing about the person) and sends the visitor to the right store
+        // with the source and campaign attached. Only letters, digits and
+        // hyphens are passed on.
+        var PAGE = '/far';
+        var q = new URLSearchParams(location.search);
+        var clean = function (v) { return (v || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 32); };
+        var src = clean(q.get('utm_source'));
+        var campaign = clean(q.get('utm_campaign'));
+        var medium = clean(q.get('utm_medium'));
+
+        function out(store) {
+            var p = new URLSearchParams({ s: store, p: PAGE });
+            if (src) p.set('src', src);
+            if (campaign) p.set('c', campaign);
+            if (medium) p.set('m', medium);
+            return '/go/out/?' + p.toString();
+        }
+
+        // iPadOS reports itself as a Mac, so touch support tells it apart.
+        var ua = navigator.userAgent || '';
+        var isIOS = /iPad|iPhone|iPod/.test(ua) ||
+                    (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+        var isAndroid = /Android/.test(ua);
+
+        document.querySelectorAll('.js-ios').forEach(function (a) {
+            a.href = out('ios');
+            if (isAndroid) a.classList.add('hide');
+            if (isIOS) a.textContent = 'Get Dear, free';
+        });
+        document.querySelectorAll('.js-android').forEach(function (a) {
+            a.href = out('android');
+            if (isIOS) a.classList.add('hide');
+            if (isAndroid) a.textContent = 'Get Dear, free';
+        });
+    })();
+    </script>
+</body>
+</html>

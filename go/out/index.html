@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Dear</title>
+    <!-- Store-button hop for landing pages (2026-12-21). Normally the
+         scan-counter worker answers /go/out/ itself: it counts the tap and
+         redirects. This page is only the fallback if the worker is down, so
+         the button still reaches the store. It builds the same links. -->
+    <script>
+    (function () {
+        var q = new URLSearchParams(location.search);
+        var clean = function (v) { return (v || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 32); };
+        var src = clean(q.get('src')), c = clean(q.get('c')), m = clean(q.get('m'));
+        var url;
+        if (q.get('s') === 'android') {
+            var ref = 'utm_source=' + (src || 'site') + '&utm_medium=' + (m || 'web') + (c ? '&utm_campaign=' + c : '');
+            url = 'https://play.google.com/store/apps/details?id=com.elsewhere.dear&referrer=' + encodeURIComponent(ref);
+        } else {
+            var ct = ([src, c].filter(Boolean).join('-') || 'site').slice(0, 40);
+            url = 'https://apps.apple.com/app/id6760280035?ct=' + ct + '&mt=8';
+        }
+        location.replace(url);
+    })();
+    </script>
+</head>
+<body>
+    <p><a href="https://apps.apple.com/app/id6760280035">Dear on the App Store</a></p>
+    <p><a href="https://play.google.com/store/apps/details?id=com.elsewhere.dear">Dear on Google Play</a></p>
+</body>
+</html>
