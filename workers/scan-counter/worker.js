@@ -14,7 +14,7 @@
 //   2026-12-22:o:ios:/far:google:t1-far        store button tapped
 // Bots and anyone who opened a page with ?count=off are not counted.
 const LANDING = new Set(['/color', '/far', '/family']);
-const APP_STORE_PT = ''; // App Store provider token. Empty until read from App Store Connect.
+const APP_STORE_PT = '128559939'; // App Store provider token (App Store Connect campaign link tool, 2026-12-21).
 
 // Only lowercase letters, digits and hyphens, at most 32. Anything else a
 // visitor puts in the address is dropped, so keys and store links stay clean.
@@ -23,7 +23,7 @@ const BOT = /bot|crawl|spider|slurp|preview|facebookexternalhit|headless|lightho
 
 function storeUrl(store, src, medium, campaign) {
   if (store === 'ios') {
-    const ct = ([src, campaign].filter(Boolean).join('-') || 'site').slice(0, 40); // Apple caps ct at 40
+    const ct = ([src, campaign].filter(Boolean).join('-') || 'site').slice(0, 30); // App Store Connect's campaign field takes 30
     return 'https://apps.apple.com/app/id6760280035?' +
       (APP_STORE_PT ? 'pt=' + APP_STORE_PT + '&' : '') + 'ct=' + ct + '&mt=8';
   }
