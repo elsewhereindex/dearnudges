@@ -19,8 +19,8 @@
             var ref = 'utm_source=' + (src || 'site') + '&utm_medium=' + (m || 'web') + (c ? '&utm_campaign=' + c : '');
             url = 'https://play.google.com/store/apps/details?id=com.elsewhere.dear&referrer=' + encodeURIComponent(ref);
         } else {
-            var ct = ([src, c].filter(Boolean).join('-') || 'site').slice(0, 40);
-            url = 'https://apps.apple.com/app/id6760280035?ct=' + ct + '&mt=8';
+            var ct = ([src, c].filter(Boolean).join('-') || 'site').slice(0, 30);
+            url = 'https://apps.apple.com/app/id6760280035?pt=128559939&ct=' + ct + '&mt=8';
         }
         location.replace(url);
     })();
