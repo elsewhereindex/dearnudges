@@ -112,7 +112,7 @@
 
         <h1 id="headline">Who in your family would love a call today?</h1>
 
-        <p class="lede">Dear is a simple app for your phone. Each day it shows you one or two people you care about, with a button to text or call them.</p>
+        <p class="lede">Dear is a little reminder on your phone. Each day it shows you one or two people you care about, with a button to text or call them.</p>
 
         <div class="get">
             <a class="btn js-ios" href="/go/out/?s=ios&amp;p=/family">Get Dear for iPhone</a>
@@ -188,12 +188,12 @@
         document.querySelectorAll('.js-ios').forEach(function (a) {
             a.href = out('ios');
             if (isAndroid) a.classList.add('hide');
-            if (isIOS) a.textContent = 'Get Dear, free';
+            if (isIOS) a.textContent = 'Get Dear';
         });
         document.querySelectorAll('.js-android').forEach(function (a) {
             a.href = out('android');
             if (isIOS) a.classList.add('hide');
-            if (isAndroid) a.textContent = 'Get Dear, free';
+            if (isAndroid) a.textContent = 'Get Dear';
         });
     })();
     </script>
