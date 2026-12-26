@@ -486,6 +486,8 @@ def jsonld(page, locale, out):
             "applicationCategory": "LifestyleApplication", "inLanguage": locale,
             "description": _text(desc.group(1)) if desc else "",
             "installUrl": [APP_STORE, PLAY_STORE], "sameAs": [APP_STORE, PLAY_STORE],
+            # Free to download, with in-app purchases (Earl, SEARCH, 2026-12-26).
+            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
             "publisher": {"@id": "https://dearnudges.com/#org"}},
             {"@type": "WebSite", "name": "Dear", "url": lang_url(locale, "index.html"), "inLanguage": locale,
              "publisher": {"@id": "https://dearnudges.com/#org"}}]
