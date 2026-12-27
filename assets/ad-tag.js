@@ -15,7 +15,8 @@
   var AW = 'AW-18649209517';
   // Conversion label from Google Ads > Goals > "App Store tap". Empty until that
   // conversion action exists; while empty, no conversion is sent.
-  var TAP_LABEL = '';
+  // AW-18649209517 confirmed on the account's Google tag page, 2026-12-27.
+  var TAP_LABEL = 'u0n6CIG-qtYdEK210bxF'; // "App Store tap", account 317-263-0737, made 2026-12-27
 
   var q = new URLSearchParams(location.search);
   var off = /(?:^|;\s*)nocount=1/.test(document.cookie);
