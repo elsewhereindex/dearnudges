@@ -48,7 +48,12 @@
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag('js', new Date());
-    window.gtag('config', AW);
+    // Measurement only: no ad personalization, no remarketing lists. Set
+    // before config so every hit carries npa=1 (matches Whim PR #7, 2026-12-27).
+    window.gtag('consent', 'default', { ad_personalization: 'denied' });
+    window.gtag('set', 'allow_ad_personalization_signals', false);
+    window.gtag('set', 'allow_google_signals', false);
+    window.gtag('config', AW, { allow_ad_personalization_signals: false, allow_google_signals: false });
     var s = document.createElement('script');
     s.async = true;
     s.src = 'https://www.googletagmanager.com/gtag/js?id=' + AW;
