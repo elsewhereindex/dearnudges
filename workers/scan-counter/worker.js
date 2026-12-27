@@ -12,8 +12,14 @@
 //   2026-10-14:/go/c03                         QR or bio link opened
 //   2026-12-22:v:/far:google:t1-far            landing page visit
 //   2026-12-22:o:ios:/far:google:t1-far        store button tapped
+//   2026-12-27:r:/far:google:t1-far            return visit (phone has been on an ad page before)
 // Bots and anyone who opened a page with ?count=off are not counted.
 const LANDING = new Set(['/color', '/far', '/family']);
+const G = 'https://www.googletagmanager.com https://www.googleadservices.com https://www.google.com https://google.com https://googleads.g.doubleclick.net https://pagead2.googlesyndication.com https://ad.doubleclick.net';
+// The site's policy (set in Cloudflare) with Google's ad hosts added, for the ad pages only (2026-12-27).
+const AD_CSP = "default-src 'self'; script-src 'self' 'unsafe-inline' " + G + "; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; " +
+  "img-src 'self' data: " + G + "; font-src 'self' https://fonts.gstatic.com; connect-src 'self' " + G + "; " +
+  "frame-src https://td.doubleclick.net https://www.googletagmanager.com; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'; upgrade-insecure-requests";
 const APP_STORE_PT = '128559939'; // App Store provider token (App Store Connect campaign link tool, 2026-12-21).
 
 // Only lowercase letters, digits and hyphens, at most 32. Anything else a
@@ -70,9 +76,36 @@ export default {
         return Response.redirect(storeUrl(store, src, medium, campaign), 302);
       }
 
+      // Is this visitor in the United States? Asked by /assets/ad-tag.js, which
+      // loads Google's ad tag only when the answer is yes (2026-12-27).
+      if (dear && path === '/go/where') {
+        return new Response(JSON.stringify({ us: !!(request.cf && request.cf.country === 'US') }),
+          { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } });
+      }
+
+      // Return visit: one beacon from /assets/ad-tag.js when this phone has
+      // been on an ad page before. Counted like a visit, under r: instead of v:.
+      if (dear && path === '/go/back') {
+        const from = LANDING.has(q.get('p')) ? q.get('p') : '/other';
+        if (request.method === 'POST' && !optOut && !BOT.test(request.headers.get('User-Agent') || '')) {
+          bump(env, ctx, `${day}:r:${from}:${src || '-'}:${campaign || '-'}`);
+        }
+        return new Response(null, { status: 204, headers: { 'Cache-Control': 'no-store' } });
+      }
+
       // Landing page visit. Count only the slash form; /far 301s to /far/ first.
       if (dear && raw.endsWith('/') && LANDING.has(path) && human) {
         bump(env, ctx, `${day}:v:${path}:${src || '-'}:${campaign || '-'}`);
+      }
+
+      // Ad pages get their own Content-Security-Policy: the site's, plus the
+      // Google hosts its ad tag needs. Every other page keeps the strict one.
+      if (dear && raw.endsWith('/') && LANDING.has(path) && request.method === 'GET') {
+        const res = await fetch(request);
+        const out = new Response(res.body, res);
+        out.headers.set('Content-Security-Policy', AD_CSP);
+        if (q.get('count') === 'off') out.headers.append('Set-Cookie', 'nocount=1; Path=/; Max-Age=31536000; Secure; SameSite=Lax');
+        return out;
       }
 
       // Count only the final page, /go/c03/. A code that encodes /go/c03 gets a
